@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 # Dulash Anjana
@@ -26,12 +24,18 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,py,react,nextjs,nodejs,express,tailwind,kotlin,flutter,androidstudio&perline=13" alt="Languages, Frameworks & Mobile" />
+    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,py,c,cpp,php,html,css,tailwind,react,nextjs,nodejs,express&perline=15" alt="Languages & Frameworks" />
   </a>
 </p>
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,vscode,idea,git,github,postman,figma&perline=13" alt="Databases & Tools" />
+    <img src="https://skillicons.dev/icons?i=kotlin,flutter,androidstudio,firebase,supabase,mongodb,mysql,postgres,sqlite,docker,git,github,githubactions,vscode,idea&perline=15" alt="Mobile, Databases & DevOps" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postman,figma,maven,gradle,vite,vercel,netlify,linux,apple,windows&perline=15" alt="Tools & Platforms" />
   </a>
 </p>
