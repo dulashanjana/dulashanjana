@@ -4,7 +4,7 @@
 
 **Full-Stack & Mobile Application Developer | BSc (Hons) in IT @ SLIIT**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-DULASHANJANA.DEV-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-DULASH--ANJANA--PORTFOLIO.VERCEL.APP-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dulash-anjana-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-DULASHANJANA-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dulashanjana)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT%20ME-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dulashanjana@gmail.com)
 
